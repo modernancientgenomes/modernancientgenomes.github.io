@@ -1,4 +1,15 @@
 
+- name: BreWeRY
+  group: software
+  image: images/brewery.png
+  link: https://github.com/grenaud/brewery
+  description: BreWeRY is a bwa aln-style short-read aligner for ancient DNA. It searches in the two-letter purine/pyrimidine (RY) alphabet, where deamination damage is invisible, then verifies candidate hits in DNA space with damage-aware scoring.
+  repo: grenaud/brewery
+  tags:
+    - aDNA
+    - alignment
+
+
 - name: TrailMix
   group: software
   image: images/trailmix.png
