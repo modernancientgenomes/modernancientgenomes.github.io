@@ -183,16 +183,15 @@
      - mtDNA
 
 
-- name: 22126 - Introduction to Next-Generation Sequencing Analysis
+- name: IFT-2008 - Algorithmes et structures de données
   group: education
   image: images/ngs.png
-  link: https://teaching.healthtech.dtu.dk/22126/index.php/22126_-_Next_Generation_Sequencing_Analysis
-  description: Three-week graduate-level course on introduction to next-generation sequencing (NGS) data analysis, introduction to UNIX and command-line use.
+  link: https://www.ulaval.ca/etudes/cours/ift-2008-algorithmes-et-structures-de-donnees
+  description: Undergraduate course at Université Laval on algorithm design and worst-case analysis, and on data structures (vectors, lists, stacks, queues, trees, heaps, binary search trees, graphs, hash tables).
 
 
-- name: Introduction to population genetics, human ancestry and health
+- name: BIF-4003 / BIF-7003 - Algorithmes en bioinformatique
   group: education
   image: images/popgen.png
-  link: https://teaching.healthtech.dtu.dk/22126/index.php/22126_-_Next_Generation_Sequencing_Analysis
-  description: Three-month graduate-level course to understand basic concepts in population genetics concepts and their links to human health and disease (starting Fall 2024)
-  
+  link: https://www.ulaval.ca/etudes/cours/bif-7003-algorithmes-en-bioinformatique
+  description: Undergraduate (BIF-4003) and graduate (BIF-7003) course at Université Laval on algorithms for bioinformatics.
