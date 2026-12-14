@@ -1,129 +1,34 @@
 ---
-title: Home
+title: Tools
+nav:
+  order: 2
+  tooltip: Software, courses, and more
 ---
 
-# Modern and Ancient Genomes
+# <i class="fas fa-tools"></i>Tools & Education
 
-The Modern and Ancient Genomes group headed by Prof. Gabriel Renaud is found at the Université Laval. We are broadly interested in methods applied to next-generation sequencing data, ancient and environmental DNA, genotyping, allele frequencies and resolved haplotypes from either modern and ancient genomes as well as sedimentary DNA. 
+Welcome to the ‘Tools and Education’ section!
+
+At the Modern and Ancient Genomes Group, we develop software tools for ancient DNA, environmental DNA, sedimentary DNA, low-coverage data, NGS data and allele frequencies. Our tools are fully open-source and free to use. 
+
+Are you interested in improving your bioinformatics or population genetics skills? Then scroll down to the Education section, you will find courses at Université Laval to do just that! 
 
 
-{% include section.html full=true %}
-
-{% include figure.html
-  image="images/MAAG_2024.png"
-%}
+{% include search-info.html %}
 
 {% include section.html %}
 
-# Highlights
+# Tools
 
-{% capture text %}
+## Software
 
-Pangenome graphs are a data structure to represent the known diversity of a species instead of just using a linear reference. Several computational tools are being developed actively to build such graphs and subsequently align DNA sequencing reads to them. In our group, we make extensive use of pangenome graphs in combination with Bayesian inference.  
+{% include list.html component="card" data="tools" filters="group: software" %}
 
-{:.center}
-{% endcapture %}
+{% include section.html %}
 
-{%
-  include feature.html
-  image="images/Pangenome.png"
-  link="research"
-  headline="Pangenomes graph"
-  text=text
-%}
+# Educational resources
 
-{% capture text %}
-
-Ancient DNA (aDNA) is degraded DNA extracted from fossils, museum samples etc. aDNA offers an amazing opportunity to study ancient species but is plagued by fragmentation, short fragment length, chemical damage and contamination. Our group develops novel computational methods to deal with such idiosyncrasies.  
-
-{:.center}
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/ancientDNA.png"
-  link="research"
-  headline="Ancient DNA"
-  text=text
-%}
-
-{% capture text %}
-
-Sedimentary DNA (sedaDNA) is ancient environmental DNA that involves retrieving genetic material from environments where multiple organisms will contribute to it. However, the computational analysis of sedaDNA both faces the problems of ancient DNA and environmental DNA where multiple contributing species need to be deconvoluted. We craft exciting new tools to be able to analyze sedaDNA datasets for hominins, eukaryotes and microbes.  
-
-{:.center}
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/sedaDNA.png"
-  link="research"
-  headline="Sedimentary DNA"
-  text=text
-%}
-
-{% capture text %}
-
-Our group develops computational methods to analyze, store and use ancient allele frequencies. By studying genetic diversity in ancient populations, we can gain insights into the history and evolution of various species including humans. Our methods utilize advanced algorithms and statistical models to analyze large-scale datasets from modern and ancient sources.
-
-{:.center}
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/random_walks.png"
-  link="research"
-  headline="Allele frequencies"
-  text=text
-%}
+{% include list.html component="card" data="tools" filters="group: education" %}
 
 
-{% capture text %}
-Science needs to be open, reproducible and accessible to all. This is why our developed tools and analyzed data are made public on <a href="https://github.com/grenaud/">GitHub</a> and released under GPL or MIT licenses.
-
-[See our tools &nbsp;→](tools)
-{:.center}
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/tools_picture.png"
-  link="tools"
-  headline="Our Tools"
-  text=text
-%}
-
-
-{% capture text %}
-Training the next generation of new scientists and bioinformaticians is crucial. We are responsible for 2 courses at DTU which are open to DTU students as well as students from abroad and people in industry. 
-
-[See our courses &nbsp;→](tools)
-{:.center}
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/classroom.png"
-  link="tools"
-  headline="Our courses"
-  text=text
-%}
-
-
-{% capture text %}
-Our team consists of a diverse group of passionate scientists who possess unique interests and backgrounds. We all share a common goal of crafting novel computational methods for ancient and modern DNA as well as using existing tools to answer exciting scientific questions. To achieve this, we work closely with various other groups from different parts of the world that generate interesting empirical datasets.
-
-[Meet our team &nbsp;→](team)
-{:.center}
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/earthDNA.png"
-  link="team"
-  headline="Our Team"
-  text=text
-%}
-
-
-Some images on this page were generated by DALL-E and Midjourney. 
+Some images on this page were generated by Dall-E or Midjourney.
