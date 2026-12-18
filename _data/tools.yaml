@@ -1,4 +1,15 @@
 
+- name: marthe
+  group: software
+  image: images/marthe.png
+  link: https://github.com/grenaud/marthe
+  description: marthe infers karyotypes from (ultra-)low-coverage shotgun data. For each BAM/CRAM it returns the posterior probability of every karyotype in a config file (sex-chromosome aneuploidies, trisomies, microdeletions, arm-level gains/losses), modelling fragment length and GC strata, contamination/mosaicism and overdispersion. Dedicated to Marthe Gautier, who discovered the extra chromosome 21 in Down syndrome.
+  repo: grenaud/marthe
+  tags:
+    - aDNA
+    - karyotype
+
+
 - name: BreWeRY
   group: software
   image: images/brewery.png
