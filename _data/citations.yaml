@@ -1,5 +1,81 @@
 ---
 
+- id: balicki2026pandia
+  type: article
+  title: 'Pandia: rotating and orienting circular genomes for multiple sequence alignment by progressive variation-graph alignment'
+  journal: bioRxiv
+  year: '2026'
+  publisher: bioRxiv
+  issued:
+  - year: 2026
+  date: '2026-12-01'
+  authors:
+  - Alexandra Balicki
+  - André Jørgensen
+  - Nicola Vogel
+  - Joshua Daniel Rubin
+  - Peter Wad Sackett
+  - Gabriel Renaud
+
+- id: renaud2026brewery
+  type: article
+  title: 'BreWeRY: fast and accurate ancient DNA mapping using a Burrows-Wheeler encoding of RYmers'
+  journal: bioRxiv
+  year: '2026'
+  publisher: bioRxiv
+  issued:
+  - year: 2026
+  date: '2026-12-01'
+  authors:
+  - Gabriel Renaud
+
+- id: boucher2026trailmix
+  type: article
+  title: 'TrailMix: Mixture Proportion and Placement Estimation of Ancient Hominin mtDNA Samples using a Pangenomic Reference Graph'
+  journal: bioRxiv
+  year: '2026'
+  publisher: bioRxiv
+  issued:
+  - year: 2026
+  date: '2026-11-01'
+  authors:
+  - Jolan Boucher
+  - Nicola Alexandra Vogel
+  - Viviane Slon
+  - Peter Wad Sackett
+  - Elena Irene Zavala
+  - Gabriel Renaud
+
+- id: boukhris2026linguistic
+  type: article
+  title: 'Linguistic Affiliation and the Structure of Cultural Values: Evidence from the World Values Survey'
+  journal: PsyArXiv
+  year: '2026'
+  publisher: PsyArXiv
+  issued:
+  - year: 2026
+  date: '2026-08-01'
+  authors:
+  - Meriem Boukhris
+  - Farah Benzarti
+  - Peter Wad Sackett
+  - Montassar Ben Messaoud
+  - Gabriel Renaud
+
+- id: kraft2026ancient
+  type: article
+  title: 'Ancient Reconstructed Proteins: A Framework for Resurrecting Protein Structures from Million-Year-Old Metagenomes'
+  journal: bioRxiv
+  year: '2026'
+  publisher: bioRxiv
+  issued:
+  - year: 2026
+  date: '2026-08-01'
+  authors:
+  - Louis Kraft
+  - Peter Wad Sackett
+  - Gabriel Renaud
+
 - id: murchie2026ground
   type: article
   title: Ground squirrel coprolites preserve complex archives of ancient environmental
@@ -32,6 +108,8 @@
     DNA with diploid individuals'
   journal: 'G3: Genes, Genomes, Genetics'
   year: '2026'
+  volume: '16'
+  number: '7'
   pages: jkag099
   publisher: 'G3: Genes, Genomes, Genetics'
   issued:
